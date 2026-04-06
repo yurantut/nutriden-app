@@ -1,7 +1,8 @@
 services:
-  - type: web
-    name: nutriden
-    env: node
+  - name: nutriden
+    type: web
+    runtime: node
+    plan: free
     buildCommand: npm install && npm run build && cp -r client/public/* dist/public/
     startCommand: node dist/index.cjs
     envVars:
