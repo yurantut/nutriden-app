@@ -1,0 +1,5 @@
+node_modules/
+nutrition.db
+dist/
+*.db
+.env

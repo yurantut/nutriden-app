@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: nutriden
+    env: node
+    buildCommand: npm install && npm run build && cp -r client/public/* dist/public/
+    startCommand: node dist/index.cjs
+    envVars:
+      - key: NODE_ENV
+        value: production
+    healthCheckPath: /api/profile
